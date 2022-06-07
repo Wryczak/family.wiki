@@ -8,7 +8,7 @@
 - [x] crud family members
 - [x] grid of family members with paging and searching 
 - [ ] save age as date of birth #8
-- [ ] add unlimited tree of relationships (child/father/grandfather/great grandfather + everybody else - wife/sister etc)
+- [ ] add unlimited tree of relationships #9
 - [ ] display family diagram / family tree
 - [ ] allow everybody to register to gain control of the account/person subject to approval
 - [ ] website should work on a mobile phone

@@ -21,3 +21,9 @@
 - [ ] add exception handling (logging + user friendly error page with correlation id of the error)
 - [ ] automated build in github actions
 - [ ] deployment to azure (hosting for test (git development branch) and production (git master branch) environments)
+
+# collaboration / workflow
+- create github project
+- define github milestones (releases/deliverables)
+- create github issues (define scope of the code change)
+- commit coda against github issues 

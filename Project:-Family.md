@@ -10,6 +10,10 @@
 - [ ] add unlimited tree of relationships (child/father/grandfather/great grandfather + everybody else - wife/sister etc)
 - [ ] display family diagram / family tree
 - [ ] allow everybody to register to gain control of the account/person subject to approval
+- [ ] website should work on a mobile phone
+- [ ] upload profile photo from the mobile 
+- [ ] comment functionality
+- [ ] birthday reminders
 
 # technical aspects (infrastructure)
 - [ ] use git branching model

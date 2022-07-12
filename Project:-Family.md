@@ -17,8 +17,8 @@
 - [ ] birthday reminders
 
 # technical aspects (infrastructure)
-- [ ] use git branching model
-- [ ] add logging infrastructure (jlog)
+- [x] use git branching model
+- [x] add logging infrastructure (jlog)
 - [ ] add exception handling (logging + user friendly error page with correlation id of the error)
 - [ ] automated build in github actions
 - [ ] deployment to azure (hosting for test (git development branch) and production (git master branch) environments)
